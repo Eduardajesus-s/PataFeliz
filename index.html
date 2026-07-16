@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PataFeliz PetShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="barra-navegacao">
+    <div class="navegacao-interno">
+      <a class="marca" href="index.html">
+        <span class="marca-simbolo">🐾</span>
+        <span class="marca-nome">PataFeliz</span>
+      </a>
+      <button class="alternar-navegacao" id="alternarNavegacao" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="links-navegacao" id="linksNavegacao">
+        <a href="index.html" class="ativo">Início</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="produtos.html">Loja</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="texto-hero">
+        <p class="sobretitulo">Clínica e loja || desde 2012</p>
+        <h1>Cuidado de verdade para quem só sabe amar</h1>
+        <p class="introducao">A <b>PataFeliz</b> é um petshop dedicado a banho, tosa, atendimento veterinário
+          e produtos selecionados para cães, gatos e outros bichanos da vizinhança. Aqui cada tutor é
+          recebido pelo nome e cada animal tem sua ficha cuidada com carinho.</p>
+        <div class="acoes-hero">
+          <a href="#cadastro" class="botao botao-primario">Cadastrar cliente</a>
+          <a href="clientes.html" class="botao botao-fantasma">Ver clientes</a>
+        </div>
+      </div>
+      <div class="card-hero">
+        <div class="linha-card-hero">
+          <span class="numero-card-hero">12+</span>
+          <span class="rotulo-card-hero">anos cuidando de pequenas vidas</span>
+        </div>
+        <div class="linha-card-hero">
+          <span class="numero-card-hero">*</span>
+          <span class="rotulo-card-hero">Profissionais dedicados</span>
+        </div>
+        <div class="linha-card-hero">
+          <span class="numero-card-hero">100%</span>
+          <span class="rotulo-card-hero">amor por focinhos</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre">
+      <h2>Sobre a PataFeliz</h2>
+      <p>Somos um petshop dedicado ao bem-estar dos animais, oferecendo produtos de qualidade e um atendimento
+        acolhedor. Nossa missão é cuidar dos pets com carinho, proporcionando tudo o que eles precisam para viver com
+        saúde, conforto e felicidade. Aqui, seu melhor amigo é tratado como parte da nossa família.</p>
+    </section>
+
+    <section class="cadastro" id="cadastro">
+      <h2>Cadastro de cliente</h2>
+      <p class="subtitulo-secao">Preencha os dados do tutor e do animal para registrar um novo atendimento.</p>
+
+      <form id="formCadastro" class="grade-formulario" novalidate>
+        <fieldset class="bloco-formulario">
+          <legend>Tutor</legend>
+          <div class="campo">
+            <label for="tutorNome">Nome do tutor</label>
+            <input type="text" id="tutorNome" name="tutorNome" required placeholder="Ex: Marina Souza">
+          </div>
+          <div class="campo">
+            <label for="tutorTelefone">Telefone</label>
+            <input type="tel" id="tutorTelefone" name="tutorTelefone" required placeholder="(51) 99999-0000">
+          </div>
+          <div class="campo campo-completo">
+            <label for="tutorEndereco">Endereço</label>
+            <input type="text" id="tutorEndereco" name="tutorEndereco" required placeholder="Rua, número, bairro">
+          </div>
+          <div class="campo">
+            <label for="dataAtendimento">Data do atendimento</label>
+            <input type="date" id="dataAtendimento" name="dataAtendimento" required>
+          </div>
+        </fieldset>
+
+        <fieldset class="bloco-formulario">
+          <legend>Animal</legend>
+          <div class="campo">
+            <label for="animalNome">Nome do animal</label>
+            <input type="text" id="animalNome" name="animalNome" required placeholder="Ex: Toby">
+          </div>
+          <div class="campo">
+            <label for="animalIdade">Idade</label>
+            <input type="number" id="animalIdade" name="animalIdade" min="0" max="40" required placeholder="Anos">
+          </div>
+          <div class="campo">
+            <label for="animalPorte">Porte</label>
+            <select id="animalPorte" name="animalPorte" required>
+              <option value="" disabled selected>Selecione</option>
+              <option value="Pequeno">Pequeno</option>
+              <option value="Médio">Médio</option>
+              <option value="Grande">Grande</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <div class="acoes-formulario">
+          <button type="submit" class="botao botao-primario">Salvar cadastro</button>
+          <span id="retornoFormulario" class="retorno-formulario" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape-site">
+    <p>PataFeliz PetShop — Rua das Acácias, 245, Canoas/RS</p>
+  </footer>
+
+  <div id="notificacao" class="notificacao" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+  <script src="js/cadastro.js"></script>
+</body>
+
+</html>
